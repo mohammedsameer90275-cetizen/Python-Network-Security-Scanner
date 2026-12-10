@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+scan_*.json
+scan_*.csv
+.venv/
+venv/
